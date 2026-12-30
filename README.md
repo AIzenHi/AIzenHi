@@ -8,9 +8,9 @@
 一个把「学习」做成「作品」的人：**用 AI 辅助创作，把硬核知识变成能玩、能转、能探索的交互网页**。
 
 不满足于"读完就算学会"——数理公式要能拖着看，几十亿年的历史要能滚着看，排盘推演要能点着看。
-网页作品坚持 **单文件 · 打开即用 · 多数在线可玩**；也把 AI 带进游戏：**Godot 4 全代码生成、克隆即跑**。
+网页作品坚持 **单文件 · 打开即用 · 多数在线可玩**；也把 AI 带进游戏：**Godot 4 全代码生成、克隆即跑**；还有一批自己天天在用的**小工具与数据**。
 
-> *Turning hardcore knowledge into playable pages & games — with AI as co-pilot.*
+> *Turning hardcore knowledge into playable pages, games & tools — with AI as co-pilot.*
 
 ## 🧭 作品陈列 · 交互学习
 
@@ -40,15 +40,18 @@
 | 作品 | 一句话 | 直达 |
 |---|---|---|
 | ✍️ **NovelForge** | 网络小说 AI 创作台（Tauri v2 + React + TS + SQLite）：设定结构化锁定、动态上下文装配、三层信息隔离 | [仓库](https://github.com/AIzenHi/novelforge) |
+| 🕸️ **relationship-graph · 人际图谱** | 可视化人际/关系图谱编辑器：React + Cytoscape.js 力导向可编辑关系图 + Node/Rust 双后端 + Neo4j | [仓库](https://github.com/AIzenHi/relationship-graph) |
+| 🗂️ **github-projects · GitHub 项目看板** | 零依赖 Python 标准库：只读扫描本机开源项目与自有工程，自动提取上游 `owner/repo`，生成单页本地看板 | [仓库](https://github.com/AIzenHi/github-projects) |
+| ⚔️ **侠客武林志 · xiake-wulinzhi** | 《侠客风云传》1.0.3.1 本体表只读分析工具：武学评测 + 1v1 回合制推演 + 本地网页 + 实机对战台（自备游戏本体） | [仓库](https://github.com/AIzenHi/xiake-wulinzhi) |
 | 🐟 **大肥鱼笑话 · dafeiyu-jokes** | 中文 AI 梗语料库：1372 条 AI 主题段子，带分类与出处标注（jsonl）+ 小工具 | [仓库](https://github.com/AIzenHi/dafeiyu-jokes) |
 
 ## 🎨 兴趣坐标
 
-`数理科学` · `大历史` · `易学文化` · `交互可视化` · `AI 辅助创作` · `3D 游戏` · `怀旧像素`
+`数理科学` · `大历史` · `易学文化` · `交互可视化` · `AI 辅助创作` · `3D 游戏` · `游戏工具` · `怀旧像素`
 
 ## ⚙️ 常用技术
 
-`three.js` · `React / TypeScript` · `Python / FastAPI` · `Canvas / WebGL / GLSL` · `Vite` · `Godot 4 / GDScript` · `Tauri / Rust`
+`three.js` · `React / TypeScript` · `Python / FastAPI` · `Canvas / WebGL / GLSL` · `Vite` · `Godot 4 / GDScript` · `Tauri / Rust` · `Neo4j / Cytoscape.js`
 
 ---
 
